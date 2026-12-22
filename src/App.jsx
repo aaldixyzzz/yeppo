@@ -204,6 +204,11 @@ export default function App() {
         .select("user_id")
         .eq("user_id", session.user.id)
         .maybeSingle();
+      console.log("ADMIN CHECK:", {
+  userId: session.user.id,
+  data,
+  error
+});
 
       if (active) {
         setAdminAllowed(!error && !!data);
