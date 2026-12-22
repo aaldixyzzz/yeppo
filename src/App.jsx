@@ -639,15 +639,12 @@ export default function App() {
               <p>Memeriksa login admin...</p>
             </div>
           ) : !session ? (
-            <section
-              className="admin-panel"
-              style={{ maxWidth: 480, margin: "50px auto" }}
-            >
+            <section className="admin-panel admin-login-card">
               <span className="eyebrow">YEPPO MANAGEMENT</span>
               <h1>Login Admin</h1>
               <p>Masuk menggunakan akun admin YEPPO.</p>
 
-              <form onSubmit={handleAdminLogin}>
+              <form className="admin-login-form" onSubmit={handleAdminLogin}>
                 <label>
                   Email Admin
                   <input
@@ -752,7 +749,7 @@ export default function App() {
                   </div>
                 </div>
 
-                <form onSubmit={saveProduct}>
+                <form className="product-form" onSubmit={saveProduct}>
                   <label>
                     Nama Produk
                     <input
@@ -832,8 +829,8 @@ export default function App() {
 
                   {uploadingImage && <p>Foto sedang diupload...</p>}
 
-                  <label>
-                    URL Foto Produk
+                  <label className="wide-field">
+                   URL Foto Produk
                     <input
                       value={form.image}
                       onChange={(e) =>
@@ -858,8 +855,8 @@ export default function App() {
                     </div>
                   )}
 
-                  <label>
-                    Label Produk
+                  <label className="wide-field">
+                   Upload Foto Produk
                     <input
                       value={form.tag}
                       onChange={(e) =>
